@@ -44,7 +44,14 @@ class GrammarCorrector:
         inputs = {k: v.to(self.device) for k, v in inputs.items()}
         
         with torch.no_grad():
-            outputs = self.model.generate(**inputs, max_length=512)
+            outputs = self.model.generate(
+                **inputs,
+                max_new_tokens=128,
+                num_beams=5,
+                early_stopping=True,
+                no_repeat_ngram_size=3,
+                repetition_penalty=1.5
+            )
         
         corrected_text = self.tokenizer.decode(outputs[0], skip_special_tokens=True)
         

@@ -6,6 +6,8 @@ import logging
 import uvicorn
 
 from app.models import GrammarCorrector, Paraphraser
+from fastapi.middleware.cors import CORSMiddleware
+
 
 # Set up logging
 logging.basicConfig(level=logging.INFO)
@@ -53,6 +55,15 @@ app = FastAPI(
     title="Grammar & Paraphrasing API",
     description="API for grammar correction and text paraphrasing using open-source models",
     version="1.0.0"
+)
+
+# Allow CORS for Chrome Extension
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["*"],  # Temporarily allow any origin
+    allow_credentials=True,
+    allow_methods=["*"],
+    allow_headers=["*"],
 )
 
 @app.on_event("startup")

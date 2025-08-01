@@ -1,0 +1,31 @@
+/* Basic styling for the popup */
+.gph-popup {
+  position: absolute;
+  z-index: 999999;
+  background: #ffffff;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  padding: 6px;
+  font-family: sans-serif;
+}
+
+.gph-btn {
+  margin: 0 4px;
+  padding: 4px 8px;
+  background: #1976d2;
+  color: #fff;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.gph-btn:hover {
+  background: #145ea8;
+}
+
+.gph-btn:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
