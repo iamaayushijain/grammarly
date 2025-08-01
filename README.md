@@ -167,10 +167,8 @@ python cli.py paraphrase "This is a sentence to paraphrase." --type short
 ### Web Interface
 
 ```bash
-# Start both API and UI in one command
-python run.py
+# Start both API and UI in the conda environment
 
-# Or start them separately
 python run.py --api-only  # In one terminal
 python run.py --ui-only   # In another terminal
 ```
