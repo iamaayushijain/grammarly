@@ -1,0 +1,22 @@
+name: grammar-tool
+channels:
+  - conda-forge
+  - pytorch
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+  - pytorch
+  - transformers
+  - streamlit
+  - fastapi
+  - uvicorn
+  - pydantic
+  - typer
+  - rich
+  - sentencepiece
+  - protobuf
+  - tqdm
+  - numpy
+  - pip:
+    - accelerate 
