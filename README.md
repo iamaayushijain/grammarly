@@ -1,12 +1,4 @@
-# Grammar and Paraphrasing Tool
 
-An open-source grammar correction and paraphrasing tool with capabilities similar to Grammarly, using state-of-the-art NLP models.
-
-## 📖 Overview
-
-This project implements a complete language improvement system with two core capabilities:
-1. **Grammar correction** - Fix grammatical errors, punctuation, and spelling
-2. **Text paraphrasing** - Rewrite text while preserving its original meaning
 
 The system provides multiple interfaces (CLI, Web UI, API) and is designed for both performance and accuracy. It leverages transformer-based models fine-tuned specifically for grammar correction and paraphrasing tasks.
 
